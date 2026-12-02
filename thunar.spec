@@ -15,10 +15,10 @@
 Summary:	New modern file manager for the Xfce Desktop Environment
 Name:		thunar
 Version:	4.20.10
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		Graphical desktop/Xfce
-URL:		https://thunar.xfce.org
+URL:		https://docs.xfce.org/xfce/thunar/start
 Source0:	https://archive.xfce.org/src/xfce/%{name}/%{url_ver}/%{name}-%{version}.tar.bz2
 
 # Not yet upstreamed, adding jxl, avif, and webp as allowed wallpaper mimemtypes
